@@ -1,0 +1,39 @@
+PASS translated maximal ideal p=0, n=1
+PASS translated maximal ideal p=0, n=2
+PASS translated maximal ideal p=0, n=3
+PASS nonmonomial principal p=0
+PASS translated maximal ideal p=2, n=1
+PASS translated maximal ideal p=2, n=2
+PASS translated maximal ideal p=2, n=3
+PASS nonmonomial principal p=2
+PASS translated maximal ideal p=3, n=1
+PASS translated maximal ideal p=3, n=2
+PASS translated maximal ideal p=3, n=3
+PASS nonmonomial principal p=3
+PASS translated maximal ideal p=5, n=1
+PASS translated maximal ideal p=5, n=2
+PASS translated maximal ideal p=5, n=3
+PASS nonmonomial principal p=5
+PASS F2 maximal third
+PASS F2 (x^2) second
+PASS F2 (x^2) third
+PASS F2 Hasse witness
+PASS cusp max 1
+PASS cusp max 2
+PASS cusp max 3
+PASS cusp max 4
+PASS cusp witness
+PASS parabola nonmonomial p=0
+PASS parabola nonmonomial p=2
+PASS parabola nonmonomial p=3
+PASS dual numbers second p=0
+PASS dual numbers third p=0
+PASS dual numbers second p=2
+PASS dual numbers third p=2
+PASS dual numbers second p=3
+PASS dual numbers third p=3
+PASS node maximal second
+PASS etale product third
+PASS zero
+PASS unit
+SUMMARY: 38 passed

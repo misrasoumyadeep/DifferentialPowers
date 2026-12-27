@@ -1,0 +1,11 @@
+User-provided Mac terminal transcript (successful rerun after deleting endPackage()).
+Macaulay2 1.26.06
+1. polynomial nonmonomial ideal
+2. cusp: nonnormal and nonmonomial ideal
+3. arbitrary non-toric quotient: smooth parabola
+4. nonreduced and reducible
+5. characteristic two: Hasse derivatives
+6. characteristic three, nonmonomial
+7. nonhomogeneous quotient and repeated quotient
+8. localization represented as affine algebra
+ALL GENERAL NATIVE TESTS PASSED

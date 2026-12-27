@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version."
+title: DifferentialPowers
+type: software
+authors:
+  - family-names: Misra
+    given-names: Soumyadeep
+version: '0.1'
+license: GPL-3.0-or-later
+abstract: "Macaulay2 software for intrinsic relative differential powers in supported commutative affine algebras."
