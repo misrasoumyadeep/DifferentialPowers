@@ -1,6 +1,6 @@
 # DifferentialPowers
 
-Macaulay2 software for intrinsic relative differential powers of arbitrary ideals in supported commutative affine algebras.
+A Macaulay2 package for computing differential powers of arbitrary ideals in supported polynomial quotient rings, including singular rings.
 
 **Version 0.1 — native-tested preview.** Maintainer and author: Soumyadeep Misra. License: GPL-3.0-or-later. Development involved substantial AI assistance; independent review is pending.
 
